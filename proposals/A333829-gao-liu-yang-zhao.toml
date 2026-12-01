@@ -1,0 +1,15 @@
+id = "A333829-gao-liu-yang-zhao"
+kind = "correction"
+target = "A333829"
+status = "ready"
+evidence = "proved"
+summary = "Credit Gao, Liu, Yang and Zhao (2026, Thm. 6.5) for real-rootedness and interlacing of the A333829 row polynomials, and add the link."
+authors = ["Per W. Alexandersson"]
+notes = """Live entry checked 2026-12-01. Gao, Liu, Yang and Zhao, arXiv:2608.15100 (15 Aug 2026), Theorem 6.5: the polynomials p_n(t) = Sum_{a in PF_n} t^(n-1-des(a)) form a generalized Sturm sequence (each real-rooted, consecutive ones interlace). p_n is the reversal of the row polynomial Sum_k T(n,k) x^k, and reversal preserves real-rootedness and interlacing of polynomials with negative zeros. Their Theorem 1.2 also identifies p_(n-1) with the numerator of the Lascoux series of the cyclic permutations [2,3,...,n,1] and [n,1,...,n-1]. Their preprint predates arXiv:2609.05131."""
+
+[correction]
+field = "COMMENTS"
+old = "For every n >= 1, the row polynomial Sum_{k=0..n-1} T(n,k)*x^k is real-rooted; see Alexandersson (2026), Corollary 7.1. This also follows by combining Diaconis and Hicks (2017), Theorem 8, with Leander (2016), Corollary 3.5. - _Per W. Alexandersson_, Oct 13 2026"
+new_comment = "For every n >= 1, the row polynomial Sum_{k=0..n-1} T(n,k)*x^k is real-rooted, and consecutive row polynomials interlace; see Gao, Liu, Yang and Zhao (2026), Theorem 6.5, who show that the reversed row polynomials form a generalized Sturm sequence. Real-rootedness also follows from Alexandersson (2026), Corollary 7.1, or by combining Diaconis and Hicks (2017), Theorem 8, with Leander (2016), Corollary 3.5. - _Per W. Alexandersson_, Dec 01 2026"
+new_link = "Alice L. L. Gao, Xin-Bei Liu, Arthur L. B. Yang, and James J. Y. Zhao, <a href=\"https://arxiv.org/abs/2608.15100\">Lascoux series, parking functions and noncrossing partitions</a>, arXiv:2608.15100 [math.CO], 2026."
+editor_note = "Credit the earlier interlacing proof by Gao, Liu, Yang and Zhao; add the link."
