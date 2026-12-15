@@ -3,17 +3,17 @@ kind = "bfile"
 target = "A112493"
 status = "ready"
 evidence = "proved"
-summary = "b-file for A112493: 1326 terms, rows 0..50 (degree 50)."
+summary = "b-file for A112493: 1035 terms, rows 0..44 (degree 44)."
 authors = ["Per Alexandersson"]
-notes = "Rows computed exactly (Python integers) from the definition in the name (E2 from the recurrence of A008517). Cross-checked against the data section of the entry and against a second method: the row-polynomial recurrence of Bala and Sum T(n-j,j) = Bell numbers. Write the b-file (whole rows, 1326 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+notes = "Rows computed exactly (Python integers) from the definition in the name (E2 from the recurrence of A008517). Cross-checked against the data section of the entry and against a second method: the row-polynomial recurrence of Bala and Sum T(n-j,j) = Bell numbers. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
 
 [data]
 generator = "generators/triangle_rows.py"
 args = ["--entry", "A112493", "--max-n", "7"]
 offset = 0
-bfile_terms = 1326
+bfile_terms = 1035
 layout = "tabl"
 terms = "1, 1, 1, 1, 4, 3, 1, 11, 25, 15, 1, 26, 130, 210, 105, 1, 57, 546, 1750, 2205, 945, 1, 120, 2037, 11368, 26775, 27720, 10395, 1, 247, 7071, 63805, 247555, 460845, 405405, 135135"
 
 [oeis]
-links = ["Per Alexandersson, <a href=\"/A112493/b112493.txt\">Table of n, a(n) for n = 0..1325 (rows 0..50, flattened)</a>"]
+links = ["Per Alexandersson, <a href=\"/A112493/b112493.txt\">Table of n, a(n) for n = 0..1034 (rows 0..44, flattened)</a>"]

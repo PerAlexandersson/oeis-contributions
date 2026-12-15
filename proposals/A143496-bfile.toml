@@ -3,17 +3,17 @@ kind = "bfile"
 target = "A143496"
 status = "ready"
 evidence = "proved"
-summary = "b-file for A143496: 1326 terms, rows 4..54 (degree 50)."
+summary = "b-file for A143496: 1035 terms, rows 4..48 (degree 44)."
 authors = ["Per Alexandersson"]
-notes = "Rows computed exactly (Python integers) from the stated sum formula T(n+4,k+4) = (1/k!) Sum (-1)^(k-i) C(k,i) (i+4)^n. Cross-checked against the data section of the entry and against a second method: the recurrence. Write the b-file (whole rows, 1326 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+notes = "Rows computed exactly (Python integers) from the stated sum formula T(n+4,k+4) = (1/k!) Sum (-1)^(k-i) C(k,i) (i+4)^n. Cross-checked against the data section of the entry and against a second method: the recurrence. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
 
 [data]
 generator = "generators/triangle_rows.py"
 args = ["--entry", "A143496", "--max-n", "7"]
 offset = 4
-bfile_terms = 1326
+bfile_terms = 1035
 layout = "tabl"
 terms = "1, 4, 1, 16, 9, 1, 64, 61, 15, 1"
 
 [oeis]
-links = ["Per Alexandersson, <a href=\"/A143496/b143496.txt\">Table of n, a(n) for n = 4..1329 (rows 4..54, flattened)</a>"]
+links = ["Per Alexandersson, <a href=\"/A143496/b143496.txt\">Table of n, a(n) for n = 4..1038 (rows 4..48, flattened)</a>"]
