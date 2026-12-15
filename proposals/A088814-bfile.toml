@@ -1,0 +1,19 @@
+id = "A088814-bfile"
+kind = "bfile"
+target = "A088814"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A088814: 1035 terms, rows 1..45."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the matrix product in the name: unsigned Lah triangle times the Stirling2 triangle. Cross-checked against the data section of the entry and against a second method: the Bell transform of A000262(n+1), as stated in the entry, on all rows. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_2.py"
+args = ["--entry", "A088814", "--max-n", "3"]
+offset = 1
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 3, 1, 13, 9, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A088814/b088814.txt\">Table of n, a(n) for n = 1..1035 (rows 1..45, flattened)</a>"]

@@ -1,0 +1,19 @@
+id = "A352687-bfile"
+kind = "bfile"
+target = "A352687"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A352687: 1035 terms, rows 0..44."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the entry's additive formula, with T(n,n) = 1 and T(n,0) = 0 for n > 0. Cross-checked against the data section of the entry and against a second method: the entry's polynomial recurrence and the entry's multiplicative formula, both on all rows. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_2.py"
+args = ["--entry", "A352687", "--max-n", "3"]
+offset = 0
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 0, 1, 0, 1, 1, 0, 1, 2, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A352687/b352687.txt\">Table of n, a(n) for n = 0..1034 (rows 0..44, flattened)</a>"]

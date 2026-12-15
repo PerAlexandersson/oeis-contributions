@@ -1,0 +1,19 @@
+id = "A098436-bfile"
+kind = "bfile"
+target = "A098436"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A098436: 1035 terms, rows 0..44."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the entry's recurrence T(n,k) = (k+1)^3 T(n-1,k) + T(n-1,k-1), T(0,0) = 1. Cross-checked against the data section of the entry and against a second method: the partial-fraction formula T(n,k) = Sum_i i^(3n)/Prod_(j != i)(i^3 - j^3), i, j = 1..k+1, on all rows. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_2.py"
+args = ["--entry", "A098436", "--max-n", "3"]
+offset = 0
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 1, 1, 1, 9, 1, 1, 73, 36, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A098436/b098436.txt\">Table of n, a(n) for n = 0..1034 (rows 0..44, flattened)</a>"]

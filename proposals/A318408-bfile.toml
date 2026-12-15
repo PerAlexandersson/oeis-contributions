@@ -1,0 +1,19 @@
+id = "A318408-bfile"
+kind = "bfile"
+target = "A318408"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A318408: 1037 terms, rows 0..46."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from exact counting from the definition: the lexicographic index mod 6 is fixed by the relative order of the last three entries (patterns 132 and 321 for the residues 1 and 5), so rows are counted by descents with a dynamic program. The data and the entry's program (which uses n!) count permutations of [n] in row n; the name and the second comment say [n+1], which should be [n]. Rows 0 and 1 are the single entry 0 and row n >= 2 has n-1 entries. Cross-checked against the data section of the entry and against a second method: brute force over all permutations with the true lexicographic index for rows 4..9, and a second decomposition (prefix of length n-3, closed-form gap counts) on all rows. Write the b-file (whole rows, 1037 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_2.py"
+args = ["--entry", "A318408", "--max-n", "3"]
+offset = 0
+bfile_terms = 1037
+layout = "tabf"
+terms = "0, 0, 1, 1, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A318408/b318408.txt\">Table of n, a(n) for n = 0..1036 (rows 0..46, flattened)</a>"]

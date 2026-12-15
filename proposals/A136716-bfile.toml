@@ -1,0 +1,19 @@
+id = "A136716-bfile"
+kind = "bfile"
+target = "A136716"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A136716: 1035 terms, rows 1..45."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the entry's closed form T(n,k) = floor(n/2)! floor((n+1)/2)! binomial(floor((n-1)/2), k-floor(n/2)) binomial(floor(n/2)+1, k-floor((n-1)/2)), with the zeros of the triangle. Cross-checked against the data section of the entry and against a second method: the entry's recurrence, a rook-theory count of the board of non-excedance cells, both on all rows, and brute force over permutations on rows 1..8. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_2.py"
+args = ["--entry", "A136716", "--max-n", "3"]
+offset = 1
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 0, 2, 0, 2, 4"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A136716/b136716.txt\">Table of n, a(n) for n = 1..1035 (rows 1..45, flattened)</a>"]

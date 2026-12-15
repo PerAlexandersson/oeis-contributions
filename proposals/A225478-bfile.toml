@@ -1,0 +1,19 @@
+id = "A225478-bfile"
+kind = "bfile"
+target = "A225478"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A225478: 1035 terms, rows 0..44."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the recurrence of the entry's Sage program, T(n,k) = 4 T(n-1,k-1) + (4n-1) T(n-1,k). Cross-checked against the data section of the entry and against a second method: the product formula Sum_k T(n,k) x^k = Prod_(j=1..n) (4x + 4j - 1) on all rows. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_2.py"
+args = ["--entry", "A225478", "--max-n", "3"]
+offset = 0
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 3, 4, 21, 40, 16, 231, 524, 336, 64"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A225478/b225478.txt\">Table of n, a(n) for n = 0..1034 (rows 0..44, flattened)</a>"]

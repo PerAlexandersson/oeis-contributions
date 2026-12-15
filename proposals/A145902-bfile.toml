@@ -1,0 +1,19 @@
+id = "A145902-bfile"
+kind = "bfile"
+target = "A145902"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A145902: 1035 terms, rows 0..44."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the entry's e.g.f. ((1+x)z - exp(z))/(x exp(2z) - (1+x)) for rows n >= 2 (rows 0 and 1, 1 and 1,1, are the two initial rows that the entry adds by convention and are copied from its data). Cross-checked against the data section of the entry and against a second method: a count of the faces of the Coxeter complex of type D_n from the orders of parabolic subgroups, on rows 2..20, and the f-vectors obtained from the type D Eulerian numbers (A066094, the h-vectors), on all rows n >= 2. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_2.py"
+args = ["--entry", "A145902", "--max-n", "3"]
+offset = 0
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 1, 1, 1, 4, 4, 1, 14, 36, 24"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A145902/b145902.txt\">Table of n, a(n) for n = 0..1034 (rows 0..44, flattened)</a>"]

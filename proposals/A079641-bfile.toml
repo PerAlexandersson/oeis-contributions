@@ -1,0 +1,19 @@
+id = "A079641-bfile"
+kind = "bfile"
+target = "A079641"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A079641: 1035 terms, rows 1..45."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the entry's formula T(n,k) = Sum_(i=k..n) A008277(n,i) |A008275(i,k)|. Cross-checked against the data section of the entry and against a second method: the entry's row-polynomial recurrence R(n+1,x) = x(2R(n,x+1) - R(n,x)) on all rows. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_2.py"
+args = ["--entry", "A079641", "--max-n", "3"]
+offset = 1
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 2, 1, 6, 6, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A079641/b079641.txt\">Table of n, a(n) for n = 1..1035 (rows 1..45, flattened)</a>"]
