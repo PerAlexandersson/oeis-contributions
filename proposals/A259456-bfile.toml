@@ -1,0 +1,19 @@
+id = "A259456-bfile"
+kind = "bfile"
+target = "A259456"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A259456: 1326 terms, rows 0..50 (degree 50)."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the definition (Knuth's binomial expansion of |Stirling1(n,n-j)|, via finite differences). Cross-checked against the data section of the entry and against a second method: the recurrence T(j,k)=(j+k-1)(T(j-1,k-1)+T(j-1,k)) and the triangle A269940. Write the b-file (whole rows, 1326 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows.py"
+args = ["--entry", "A259456", "--max-n", "7"]
+offset = 0
+bfile_terms = 1326
+layout = "tabl"
+terms = "1, 2, 3, 6, 20, 15, 24, 130, 210, 105, 120, 924, 2380, 2520, 945, 720, 7308, 26432, 44100, 34650, 10395, 5040, 64224, 303660, 705320, 866250, 540540, 135135, 40320, 623376, 3678840, 11098780, 18858840, 18288270, 9459450, 2027025"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A259456/b259456.txt\">Table of n, a(n) for n = 0..1325 (rows 0..50, flattened)</a>"]

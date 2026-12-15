@@ -1,0 +1,19 @@
+id = "A008958-bfile"
+kind = "bfile"
+target = "A008958"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A008958: 1326 terms, rows 0..50 (degree 50)."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the stated g.f. of the right-hand columns. Cross-checked against the data section of the entry and against a second method: central factorial numbers of the second kind (Newton divided differences). Write the b-file (whole rows, 1326 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows.py"
+args = ["--entry", "A008958", "--max-n", "7"]
+offset = 0
+bfile_terms = 1326
+layout = "tabl"
+terms = "1, 1, 1, 1, 10, 1, 1, 35, 91, 1, 1, 84, 966, 820, 1, 1, 165, 5082, 24970, 7381, 1, 1, 286, 18447, 273988, 631631, 66430, 1, 1, 455, 53053, 1768195, 14057043, 15857205, 597871, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A008958/b008958.txt\">Table of n, a(n) for n = 0..1325 (rows 0..50, flattened)</a>"]

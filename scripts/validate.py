@@ -105,6 +105,7 @@ def write_index(proposals):
 
 def write_bfile(p, directory, n_terms):
     data = p["data"]
+    n_terms = data.get("bfile_terms", n_terms)
     args = list(data.get("args", []))
     terms = run_generator(data)
     if len(terms) < n_terms and "--max-n" in args:
@@ -114,7 +115,8 @@ def write_bfile(p, directory, n_terms):
             args[i + 1] = str(int(args[i + 1]) * 2)
             terms = run_generator({**data, "args": args})
     directory.mkdir(parents=True, exist_ok=True)
-    out = directory / f"b-{p['id']}.txt"
+    name = f"b{p['target'][1:]}.txt" if p["kind"] == "bfile" else f"b-{p['id']}.txt"
+    out = directory / name
     with out.open("w") as f:
         for i, t in enumerate(terms[:n_terms]):
             f.write(f"{data['offset'] + i} {t}\n")

@@ -1,0 +1,19 @@
+id = "A074060-bfile"
+kind = "bfile"
+target = "A074060"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A074060: 1326 terms, rows 3..53 (degree 50)."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from Copeland's operator formula (index shifted by one against the entry's wording). Cross-checked against the data section of the entry and against a second method: Keel's recursion for the Poincare polynomials of the moduli spaces of stable n-pointed genus 0 curves (Trans. Amer. Math. Soc. 330, 1992), which agrees on all 51 rows. Write the b-file (whole rows, 1326 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows.py"
+args = ["--entry", "A074060", "--max-n", "7"]
+offset = 3
+bfile_terms = 1326
+layout = "tabl"
+terms = "1, 1, 1, 1, 5, 1, 1, 16, 16, 1, 1, 42, 127, 42, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A074060/b074060.txt\">Table of n, a(n) for n = 3..1328 (rows 3..53, flattened)</a>"]

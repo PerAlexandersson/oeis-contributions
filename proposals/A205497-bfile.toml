@@ -1,0 +1,19 @@
+id = "A205497-bfile"
+kind = "bfile"
+target = "A205497"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A205497: 1328 terms, rows 0..52 (degree 50)."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from Luschny's formula with A050446, from the entry's program section. Cross-checked against the data section of the entry and against a second method: the numerator of the order polynomial of the zigzag poset, counted directly, which agrees on all 53 rows. Write the b-file (whole rows, 1328 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows.py"
+args = ["--entry", "A205497", "--max-n", "7"]
+offset = 0
+bfile_terms = 1328
+layout = "tabf"
+terms = "1, 1, 1, 1, 1, 1, 3, 1, 1, 7, 7, 1, 1, 14, 31, 14, 1, 1, 26, 109, 109, 26, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A205497/b205497.txt\">Table of n, a(n) for n = 0..1327 (rows 0..52, flattened)</a>"]
