@@ -1,0 +1,19 @@
+id = "A143494-bfile"
+kind = "bfile"
+target = "A143494"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A143494: 1035 terms, rows 2..46 (degree 44)."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the stated sum formula T(n+2,k+2) = (1/k!) Sum (-1)^(k-i) C(k,i) (i+2)^n. Cross-checked against the data section of the entry and against a second method: the recurrence. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows.py"
+args = ["--entry", "A143494", "--max-n", "7"]
+offset = 2
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 2, 1, 4, 5, 1, 8, 19, 9, 1, 16, 65, 55, 14, 1, 32, 211, 285, 125, 20, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A143494/b143494.txt\">Table of n, a(n) for n = 2..1036 (rows 2..46, flattened)</a>"]

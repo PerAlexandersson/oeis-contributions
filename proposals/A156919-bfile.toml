@@ -1,0 +1,19 @@
+id = "A156919-bfile"
+kind = "bfile"
+target = "A156919"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A156919: 1035 terms, rows 0..44 (degree 44)."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the stated recurrence T(n,m) = (2m+2)T(n-1,m) + (2n-2m+1)T(n-1,m-1). Cross-checked against the data section of the entry and against a second method: explicit formula with Stirling2. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows.py"
+args = ["--entry", "A156919", "--max-n", "7"]
+offset = 0
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 2, 1, 4, 10, 1, 8, 60, 36, 1, 16, 296, 516, 116, 1, 32, 1328, 5168, 3508, 358, 1, 64, 5664, 42960, 64240, 21120, 1086, 1, 128, 23488, 320064, 900560, 660880, 118632, 3272, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A156919/b156919.txt\">Table of n, a(n) for n = 0..1034 (rows 0..44, flattened)</a>"]

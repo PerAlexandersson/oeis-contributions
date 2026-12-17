@@ -105,6 +105,7 @@ def write_index(proposals):
 
 def write_bfile(p, directory, n_terms):
     data = p["data"]
+    n_terms = data.get("bfile_terms", n_terms)
     args = list(data.get("args", []))
     terms = run_generator(data)
     if len(terms) < n_terms and "--max-n" in args:
@@ -114,10 +115,24 @@ def write_bfile(p, directory, n_terms):
             args[i + 1] = str(int(args[i + 1]) * 2)
             terms = run_generator({**data, "args": args})
     directory.mkdir(parents=True, exist_ok=True)
-    out = directory / f"b-{p['id']}.txt"
+    name = f"b{p['target'][1:]}.txt" if p["kind"] == "bfile" else f"b-{p['id']}.txt"
+    out = directory / name
+    terms = terms[:n_terms]
+    first, last = data["offset"], data["offset"] + len(terms) - 1
+    links = " ".join(p.get("oeis", {}).get("links", []))
+    stated = re.search(r"n = (\d+)\.\.(\d+)", links)
+    if stated and (int(stated[1]), int(stated[2])) != (first, last):
+        sys.exit(f"{p['id']}: link says n = {stated[1]}..{stated[2]}, b-file has {first}..{last}")
+    label = p["target"] if p["target"].startswith("A") else p["id"]
+    header = f"# {label}: a(n) for n = {first}..{last}"
+    rows = re.search(r"rows (\d+)\.\.(\d+)", links)
+    if rows:
+        count = int(rows[2]) - int(rows[1]) + 1
+        header += f", rows {rows[1]}..{rows[2]} of the triangle read by rows ({count} rows)"
     with out.open("w") as f:
-        for i, t in enumerate(terms[:n_terms]):
-            f.write(f"{data['offset'] + i} {t}\n")
+        f.write(header + "\n")
+        for i, t in enumerate(terms):
+            f.write(f"{first + i} {t}\n")
     return out
 
 

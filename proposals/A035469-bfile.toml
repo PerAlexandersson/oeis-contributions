@@ -1,0 +1,19 @@
+id = "A035469-bfile"
+kind = "bfile"
+target = "A035469"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A035469: 1035 terms, rows 1..45 (degree 44)."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the stated recurrence a(n+1,m) = (3n+m) a(n,m) + a(n,m-1). Cross-checked against the data section of the entry and against a second method: column e.g.f. with exact Fractions. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows.py"
+args = ["--entry", "A035469", "--max-n", "7"]
+offset = 1
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 4, 1, 28, 12, 1, 280, 160, 24, 1, 3640, 2520, 520, 40, 1, 58240, 46480, 11880, 1280, 60, 1, 1106560, 987840, 295960, 40040, 2660, 84, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A035469/b035469.txt\">Table of n, a(n) for n = 1..1035 (rows 1..45, flattened)</a>"]
