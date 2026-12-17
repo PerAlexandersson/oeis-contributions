@@ -29,7 +29,10 @@ OEIS, with the date) → `accepted` (A-number or edit approved) or `withdrawn` (
 - `new-sequence`: a complete new entry (`%N`, `%S/%T/%U` data, `%O`, `%K`, comments, formulas,
   example, program, links, cross-references, author).
 - `comment`, `formula`, `example`, `program`, `link`, `crossref`: an addition to an existing entry.
-- `bfile`: a new or extended b-file, generated from a script in `generators/`.
+- `bfile`: a new or extended b-file, generated from a script in `generators/`. For a triangle,
+  about 1000 terms ending with a complete row; the link text and the b-file's first line
+  (a `#` comment written by the validator) state the range of `n` and the rows, e.g.
+  `# A008958: a(n) for n = 0..1034, rows 0..44 of the triangle read by rows (45 rows)`.
 - `correction`: a fix to an existing entry, with the old and new text.
 
 ## Evidence levels
