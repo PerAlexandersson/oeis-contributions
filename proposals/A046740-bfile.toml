@@ -1,0 +1,19 @@
+id = "A046740-bfile"
+kind = "bfile"
+target = "A046740"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A046740: 1036 terms, rows 1..46."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from exact counting from the definition by inclusion-exclusion over successions: Sum over permutations of [n] without successions of z^asc = Sum_j (-1)^j binomial(n-1,j) z^j A_(n-j)(z), A_m the Eulerian polynomial in z = ascents (gluing j consecutive value pairs gives a permutation of [n-j] and adds j ascents); the entry's r counts ascending runs. Row 1 is 1 and row n >= 2 has n-1 entries. Cross-checked against the data section of the entry and against a second method: brute force over permutations on rows 1..9, and the recurrence printed in the entry, which agrees on all rows. Write the b-file (whole rows, 1036 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_2.py"
+args = ["--entry", "A046740", "--max-n", "3"]
+offset = 1
+bfile_terms = 1036
+layout = "tabf"
+terms = "1, 1, 1, 2"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A046740/b046740.txt\">Table of n, a(n) for n = 1..1036 (rows 1..46, flattened)</a>"]

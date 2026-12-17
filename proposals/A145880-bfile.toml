@@ -1,0 +1,19 @@
+id = "A145880-bfile"
+kind = "bfile"
+target = "A145880"
+status = "ready"
+evidence = "proved"
+summary = "b-file for A145880: 1036 terms, rows 1..46."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the entry's e.g.f. with the plus sign. Row 1 is the single entry 0 and row n >= 2 has n-1 entries. Cross-checked against the data section of the entry and against a second method: brute force over fixed-point-free permutations (parity from the cycle count) on rows 2..9, the identity even + odd = derangement polynomial (Eulerian inclusion-exclusion) and the known difference (-1)^(n-1)(n-1) between the even and odd counts, on all rows. Write the b-file (whole rows, 1036 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-15: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_2.py"
+args = ["--entry", "A145880", "--max-n", "3"]
+offset = 1
+bfile_terms = 1036
+layout = "tabf"
+terms = "0, 1, 0, 0"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A145880/b145880.txt\">Table of n, a(n) for n = 1..1036 (rows 1..46, flattened)</a>"]
