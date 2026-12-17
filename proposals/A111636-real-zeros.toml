@@ -1,0 +1,17 @@
+id = "A111636-real-zeros"
+kind = "comment"
+target = "A111636"
+status = "ready"
+evidence = "proved"
+summary = "Prove that the row polynomials of A111636 have only real zeros (recorded as an observation by Peter Bala), via Kurtz's coefficient criterion; also for q^(k(n-k)) with q >= 2."
+authors = ["Per W. Alexandersson"]
+notes = """Live entry checked 2026-12-17: Peter Bala's comment of Apr 09 2013 says "The row polynomials appear to have only real zeros." Proof: with a_k = T(n,k) = binomial(n,k)*2^(k(n-k)), the exponents satisfy 2k(n-k) - (k-1)(n-k+1) - (k+1)(n-k-1) = 2, so a_k^2/(a_(k-1)*a_(k+1)) = 4*(k+1)*(n-k+1)/(k*(n-k)) > 4 for 1 <= k <= n-1. Kurtz (1992) then gives n distinct real zeros, negative since all coefficients are positive. The same argument works with 2 replaced by any real q >= 2. Formalized in Lean (public RealRooted library, RealRooted.A111636.bicoloredRow_splits). Human proof page: https://www.symmetricfunctions.com/oeisA111636.htm (deploy the page before submitting). Editors may prefer to edit Bala's sentence to refer to the new comment."""
+
+[oeis]
+comments = [
+  "The row polynomials have only real zeros; for n >= 1 they are simple and negative. Indeed T(n,k)^2 > 4*T(n,k-1)*T(n,k+1) for 1 <= k <= n-1, since the ratio equals 4*(k+1)*(n-k+1)/(k*(n-k)), so Kurtz's criterion applies. More generally, Sum_{k=0..n} binomial(n,k)*q^(k*(n-k))*x^k has only real zeros for every real q >= 2. - _Per W. Alexandersson_, Dec 17 2026",
+]
+links = [
+  "Per Alexandersson, <a href=\"https://www.symmetricfunctions.com/oeisA111636.htm\">Real zeros of the rows of A111636</a>, Symmetric functions catalog.",
+  "David C. Kurtz, <a href=\"https://doi.org/10.1080/00029890.1992.11995845\">A sufficient condition for all the roots of a polynomial to be real</a>, Amer. Math. Monthly 99 (1992), 259-263.",
+]
