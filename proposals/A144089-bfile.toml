@@ -1,0 +1,19 @@
+id = "A144089-bfile"
+kind = "bfile"
+target = "A144089"
+status = "draft"
+evidence = "proved"
+summary = "b-file for A144089: 1035 terms, rows 0..44."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers and fractions) from the entry's formula T(n,k) = (n!/(n-k)!) Sum_(m=0..k) (-1)^m/m! binomial(n-m,k-m) (the factor written -1^m in the entry is read as (-1)^m, which reproduces the data). Cross-checked against the data section of the entry and against a second method: the recurrence of the entry's SageMath program (which produces the rows in reverse order) on all rows, and brute force over partial bijections without fixed points for rows 0..6. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-29: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_3.py"
+args = ["--entry", "A144089", "--max-n", "8"]
+offset = 0
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 1, 0, 1, 2, 1, 1, 6, 9, 2, 1, 12, 42, 44, 9, 1, 20, 130, 320, 265, 44, 1, 30, 315, 1420, 2715, 1854, 265, 1, 42, 651, 4690, 16275, 25494, 14833, 1854, 1, 56, 1204, 12712, 70070, 198184, 263284, 133496, 14833"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A144089/b144089.txt\">Table of n, a(n) for n = 0..1034 (rows 0..44, flattened)</a>"]

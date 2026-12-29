@@ -1,0 +1,19 @@
+id = "A181613-bfile"
+kind = "bfile"
+target = "A181613"
+status = "draft"
+evidence = "proved"
+summary = "b-file for A181613: 1035 terms, rows 1..45."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the definition: T(n,m) = (-1)^m [y^(2m)] (2n)! [x^(2n)] 1/cn(x,y), with the Taylor coefficients of cn obtained from the system sn' = cn dn, cn' = -sn dn, dn' = -m sn cn (m = y^2) and inverted as a series. Cross-checked against the data section of the entry and against two other methods on all rows: the continued fraction of the entry (Wall, 94.19), and Jacobi's imaginary transformation 1/cn(u,k) = cn(iu, sqrt(1-k^2)) applied to the cn polynomials from their continued fraction. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-29: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_3.py"
+args = ["--entry", "A181613", "--max-n", "7"]
+offset = 1
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 5, 4, 61, 76, 16, 1385, 2424, 1104, 64, 50521, 113672, 79728, 16832, 256, 2702765, 7432604, 7052528, 2586112, 264448, 1024, 199360981, 647923188, 775638816, 408850432, 85975296, 4205568, 4096"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A181613/b181613.txt\">Table of n, a(n) for n = 1..1035 (rows 1..45, flattened)</a>"]
