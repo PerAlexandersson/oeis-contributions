@@ -1,0 +1,19 @@
+id = "A395456-bfile"
+kind = "bfile"
+target = "A395456"
+status = "draft"
+evidence = "proved"
+summary = "b-file for A395456: 1035 terms, rows 0..44."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the name, T(n,k) = (1/(2k)!) Sum_(j=0..2k) (-1)^j binomial(2k,j) (2+k-j)^(2n). Cross-checked against the data section of the entry and against a second method on all rows: the forward-difference expansion T(n,k) = Sum_(i=2k..2n) binomial(2n,i) (2-k)^(2n-i) Stirling2(i,2k), with Stirling2 by its recurrence. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-29: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_3.py"
+args = ["--entry", "A395456", "--max-n", "7"]
+offset = 0
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 4, 1, 16, 25, 1, 64, 301, 65, 1, 256, 3025, 1701, 126, 1, 1024, 28501, 34105, 6027, 210, 1, 4096, 261625, 611501, 210232, 16467, 319, 1, 16384, 2375101, 10391745, 6339333, 912340, 38038, 455, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A395456/b395456.txt\">Table of n, a(n) for n = 0..1034 (rows 0..44, flattened)</a>"]

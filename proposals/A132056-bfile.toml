@@ -1,0 +1,19 @@
+id = "A132056-bfile"
+kind = "bfile"
+target = "A132056"
+status = "draft"
+evidence = "proved"
+summary = "b-file for A132056: 1035 terms, rows 1..45."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the stated recurrence a(n+1,m) = (7n+m) a(n,m) + a(n,m-1), a(1,1) = 1, a(n,m) = 0 for n < m. Cross-checked against the data section of the entry and against two other methods on all rows: the Bell transform of the name (partial Bell polynomials with x_j = Prod_(i=0..j-1) (7i+1)), and the column e.g.f. ((1-7x)^(-1/7) - 1)^m/m! with exact fractions. The entry links a table of the first 10 rows, which is not a b-file. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-29: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_3.py"
+args = ["--entry", "A132056", "--max-n", "8"]
+offset = 1
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 8, 1, 120, 24, 1, 2640, 672, 48, 1, 76560, 22800, 2160, 80, 1, 2756160, 920160, 104880, 5280, 120, 1, 118514880, 43243200, 5639760, 347760, 10920, 168, 1, 5925744000, 2323918080, 336510720, 24071040, 937440, 20160, 224, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A132056/b132056.txt\">Table of n, a(n) for n = 1..1035 (rows 1..45, flattened)</a>"]

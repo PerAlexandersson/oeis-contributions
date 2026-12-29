@@ -1,0 +1,19 @@
+id = "A297178-bfile"
+kind = "bfile"
+target = "A297178"
+status = "draft"
+evidence = "proved"
+summary = "b-file for A297178: 1035 terms, rows 6..50."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers and fractions) from the entry's closed formula T(n,k) = (-6(n-2)(n-1) - k^2 (5n-13) + k (5n^2-9n-8)) (n-4)! n!/(1440 (k-2)! k! (n-4-k)! (n-k)!) (Robert Coquereaux, Mar 05 2024). Cross-checked against the data section of the entry and against a second method: the formula of Cori and Hetyei in terms of gam(n,k) (also in the entry) on all rows, and brute force over all set partitions of [n] with the genus given by k + cyc(sigma^(-1) gamma) = n + 1 - 2g for rows 6..10. Row n has the n-5 entries k = 2..n-4. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-29: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_3.py"
+args = ["--entry", "A297178", "--max-n", "13"]
+offset = 6
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 7, 21, 28, 210, 161, 84, 1134, 2184, 777, 210, 4410, 15330, 13713, 2835, 462, 13860, 75075, 121275, 63063, 8547, 924, 37422, 289905, 729960, 685608, 233772, 22407, 1716, 90090, 942942, 3396393, 4972968, 3063060, 738738, 52767"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A297178/b297178.txt\">Table of n, a(n) for n = 6..1040 (rows 6..50, flattened)</a>"]

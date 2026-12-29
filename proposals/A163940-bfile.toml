@@ -1,0 +1,19 @@
+id = "A163940-bfile"
+kind = "bfile"
+target = "A163940"
+status = "draft"
+evidence = "proved"
+summary = "b-file for A163940: 1035 terms, rows 0..44."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the entry's column generating functions Gf(p,x) = 1/((1-(p-1)x)^2 Prod_(k=1..p-2) (1-kx)), Gf(1,x) = 1, with T(p+q-1,q) = [x^q] Gf(p,x) as in the entry's first Maple program (so every row ends with T(n,n) = 0 for n >= 1). Cross-checked against the data section of the entry and against a second method on all rows: the polynomials M(x,m) of the comments, obtained as the truncation to degree m of ST(x,m) Sum_(j>=0) (-1)^j j! x^j with ST(x,m) = Sum_k Stirling2(m+1,m+1-k) x^k (the formal series form of g(x,m) = (-1)^m (M(x,m) x - ST(x,m) Ei(1,1/x) exp(1/x))/x^(m+1)). Peter Bala's conjectural explicit formula also agrees on all 45 rows (not used for the data). Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-29: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_3.py"
+args = ["--entry", "A163940", "--max-n", "9"]
+offset = 0
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 1, 0, 1, 2, 0, 1, 5, 3, 0, 1, 9, 17, 4, 0, 1, 14, 52, 49, 5, 0, 1, 20, 121, 246, 129, 6, 0, 1, 27, 240, 834, 1039, 321, 7, 0, 1, 35, 428, 2250, 5037, 4083, 769, 8, 0, 1, 44, 707, 5214, 18201, 27918, 15274, 1793, 9, 0"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A163940/b163940.txt\">Table of n, a(n) for n = 0..1034 (rows 0..44, flattened)</a>"]

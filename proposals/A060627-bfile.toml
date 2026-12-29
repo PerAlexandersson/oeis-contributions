@@ -1,0 +1,19 @@
+id = "A060627-bfile"
+kind = "bfile"
+target = "A060627"
+status = "draft"
+evidence = "proved"
+summary = "b-file for A060627: 1035 terms, rows 1..45."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the definition: row n is (-1)^n (2n)! [x^(2n)] cn(x,y) as a polynomial in m = y^2, with the Taylor coefficients of cn obtained from the system sn' = cn dn, cn' = -sn dn, dn' = -m sn cn, sn(0) = 0, cn(0) = dn(0) = 1. Cross-checked against the data section of the entry and against a second method on all rows: the continued fraction of the entry (Wall, 94.19). Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-29: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_3.py"
+args = ["--entry", "A060627", "--max-n", "8"]
+offset = 1
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 1, 4, 1, 44, 16, 1, 408, 912, 64, 1, 3688, 30768, 15808, 256, 1, 33212, 870640, 1538560, 259328, 1024, 1, 298932, 22945056, 106923008, 65008896, 4180992, 4096, 1, 2690416, 586629984, 6337665152, 9860488448, 2536974336, 67047424, 16384"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A060627/b060627.txt\">Table of n, a(n) for n = 1..1035 (rows 1..45, flattened)</a>"]

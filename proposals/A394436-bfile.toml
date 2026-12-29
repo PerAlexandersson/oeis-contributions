@@ -1,0 +1,19 @@
+id = "A394436-bfile"
+kind = "bfile"
+target = "A394436"
+status = "draft"
+evidence = "proved"
+summary = "b-file for A394436: 1035 terms, rows 0..44."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the name: T(n,k) is the partial Bell polynomial B(n,k)(x_1, x_2, ...) with x_j = j^j (BellMatrix(n -> (n+1)^(n+1)) in the entry's Maple program), by the recurrence B(n,k) = Sum_(i=1..n-k+1) binomial(n-1,i-1) x_i B(n-i,k-1). Cross-checked against the data section of the entry and against a second method: Peter Luschny's formula on all rows, and brute force over set partitions of [n] weighted by Prod |B|^|B| (partitions into k endofunctions) for rows 0..8. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-29: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_3.py"
+args = ["--entry", "A394436", "--max-n", "8"]
+offset = 0
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 0, 1, 0, 4, 1, 0, 27, 12, 1, 0, 256, 156, 24, 1, 0, 3125, 2360, 510, 40, 1, 0, 46656, 41400, 11280, 1260, 60, 1, 0, 823543, 831012, 269535, 38360, 2625, 84, 1, 0, 16777216, 18832576, 7018368, 1198960, 105280, 4872, 112, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A394436/b394436.txt\">Table of n, a(n) for n = 0..1034 (rows 0..44, flattened)</a>"]

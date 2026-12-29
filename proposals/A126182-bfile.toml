@@ -1,0 +1,19 @@
+id = "A126182-bfile"
+kind = "bfile"
+target = "A126182"
+status = "draft"
+evidence = "proved"
+summary = "b-file for A126182: 1035 terms, rows 0..44."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the name: T = P N with P = A007318 and N(j,k) = binomial(j,k) binomial(j+1,k)/(k+1) (A001263 with offset 0, as in the entry's PARI program), T(n,k) = Sum_(j=k..n) binomial(n,j) N(j,k). Cross-checked against the data section of the entry and against two other methods on all rows: the entry's explicit formula for T(n,k), and the entry's g.f. equation G = 1 + (t+2) z G + t z^2 G^2. Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-29: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_3.py"
+args = ["--entry", "A126182", "--max-n", "9"]
+offset = 0
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 2, 1, 4, 5, 1, 8, 18, 9, 1, 16, 56, 50, 14, 1, 32, 160, 220, 110, 20, 1, 64, 432, 840, 645, 210, 27, 1, 128, 1120, 2912, 3150, 1575, 364, 35, 1, 256, 2816, 9408, 13552, 9534, 3388, 588, 44, 1, 512, 6912, 28800, 53088, 49644, 24822, 6636, 900, 54, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A126182/b126182.txt\">Table of n, a(n) for n = 0..1034 (rows 0..44, flattened)</a>"]

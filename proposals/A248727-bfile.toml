@@ -1,0 +1,19 @@
+id = "A248727-bfile"
+kind = "bfile"
+target = "A248727"
+status = "draft"
+evidence = "proved"
+summary = "b-file for A248727: 1035 terms, rows 0..44."
+authors = ["Per Alexandersson"]
+notes = "Rows computed exactly (Python integers) from the name: the row polynomial is h_n(y+1), where h_n(y) is the row polynomial of A046802, computed from its definition A046802(n,k) = Sum_(j=k..n) binomial(n,j) E1(j,j-k) with the Eulerian numbers E1 = A173018, so T(n,j) = Sum_(k=j..n) binomial(k,j) A046802(n,k). Cross-checked against the data section of the entry and against two other methods on all rows: the entry's e.g.f. y exp(x(y+1))/(y+1-exp(xy)), and the entry's formula with M(n,k) (Williams). Write the b-file (whole rows, 1035 terms) with scripts/validate.py --bfiles DIR. Live entry checked 2026-12-29: same offset and data, no b-file."
+
+[data]
+generator = "generators/triangle_rows_3.py"
+args = ["--entry", "A248727", "--max-n", "8"]
+offset = 0
+bfile_terms = 1035
+layout = "tabl"
+terms = "1, 2, 1, 5, 5, 1, 16, 24, 10, 1, 65, 130, 84, 19, 1, 326, 815, 720, 265, 36, 1, 1957, 5871, 6605, 3425, 803, 69, 1, 13700, 47950, 65646, 44240, 15106, 2394, 134, 1, 109601, 438404, 707840, 589106, 267134, 63896, 7094, 263, 1"
+
+[oeis]
+links = ["Per Alexandersson, <a href=\"/A248727/b248727.txt\">Table of n, a(n) for n = 0..1034 (rows 0..44, flattened)</a>"]
